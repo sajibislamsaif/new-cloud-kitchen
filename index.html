@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Title -->
+  <title> Html Template</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="assets/images/logo/favicon.png">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <!-- Fontasosome -->
+  <link rel="stylesheet" href="assets/css/fontasosome.min.css">
+  <!-- Slick -->
+  <link rel="stylesheet" href="assets/css/slick.css">
+  <!-- line awesome -->
+  <link rel="stylesheet" href="assets/css/line-awesome.min.css">
+  <!-- Odometer -->
+  <link rel="stylesheet" href="assets/css/odometer.css">
+  <!-- Main css -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+  <!--==================== Preloader Start ====================-->
+<div class="preloader">
+    <div class="loader-p"></div>
+</div>
+<!--==================== Preloader End ====================-->
+  <!--==================== Overlay Start ====================-->
+  <div class="body-overlay"></div>
+  <!--==================== Overlay End ====================-->
+
+  <!--==================== Sidebar Overlay End ====================-->
+  <div class="sidebar-overlay"></div>
+  <!--==================== Sidebar Overlay End ====================-->
+
+  <!-- ==================== Scroll to Top End Here ==================== -->
+  <a class="scroll-top"><i class="fas fa-angle-double-up"></i></a>
+  <!-- ==================== Scroll to Top End Here ==================== -->
+
+<!-- ==================== Header Start Here ==================== -->
+<header class="header" id="header">
+    <div class="container">
+        <nav class="navbar navbar-expand-xl navbar-light">
+            <a class="navbar-brand logo" href="index.html">
+                <img src="assets/images/logo/logo.png" alt="">
+            </a>
+            <button class="navbar-toggler header-button" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                aria-label="Toggle navigation">
+                <span id="hiddenNav"><i class="las la-bars"></i></span>
+            </button>
+            <div class="offcanvas border-0 offcanvas-end" tabindex="-1" id="offcanvasDarkNavbar">
+                <div class="offcanvas-header">
+                    <a class="logo navbar-brand" href="index.html">
+                        <img src="assets/images/logo/logo.png" alt="">
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">
+                    </button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav nav-menu align-items-xl-center justify-content-end w-100">
+                        <li class="nav-item d-xl-none">
+                            <div class="dropdown lang-box">
+                                <button class="lang-box-btn" data-bs-toggle="dropdown">
+                                    <span class="thumb">
+                                        <img class="fit-image" src="assets/images/flags/us.png" alt="usa">
+                                    </span>
+                                    <span class="text">Enlish</span>
+                                    <span class="icon">
+                                        <i class="fas fa-angle-down"></i>
+                                    </span>
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li class="lang-box-item" data-code="en">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/us.png" alt="usa">
+                                            </div>
+                                            <span class="text">Enlish</span>
+                                        </a>
+                                    </li>
+                                    <li class="lang-box-item selected" data-code="hn">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/bd.png" alt="bd">
+                                            </div>
+                                            <span class="text">Bangla</span>
+                                        </a>
+                                    </li>
+                                    <li class="lang-box-item" data-code="es">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/sp.png" alt="Spanish">
+                                            </div>
+                                            <span class="text">Spanish</span>
+                                        </a>
+                                    </li>
+                                    <li class="lang-box-item" data-code="es">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/sa.png" alt="Spanish">
+                                            </div>
+                                            <span class="text">Arabic</span>
+                                        </a>
+                                    </li>
+                                    <li class="lang-box-item" data-code="es">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/pak.png" alt="Spanish">
+                                            </div>
+                                            <span class="text">Urdu</span>
+                                        </a>
+                                    </li>
+                                    <li class="lang-box-item" data-code="es">
+                                        <a href="" class="lang-box-link">
+                                            <div class="thumb">
+                                                <img src="assets/images/flags/fr.png" alt="Spanish">
+                                            </div>
+                                            <span class="text">French</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog-details.html">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="">Contact</a>
+                        </li>
+                        <li class="nav-item d-xl-none d-block">
+                            <a href="login.html" class="btn w-100 btn--md pill btn--base">Download App</a>
+                        </li>
+                        <li class="nav-item d-xl-none d-block">
+                            <a href="login.html" class="btn w-100 btn--md pill btn-outline--dark">
+                                <span class="icon">
+                                    <i class="fa-regular fa-circle-user"></i>
+                                </span>
+                                Login
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown d-none">
+                            <a class="nav-link" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">
+                                Vehicles <span class="nav-item__icon"><i class="las la-angle-down"></i></span>
+                            </a>
+                            <ul class="dropdown-menu header-dropdown">
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Car</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Convertible</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Electric</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Motorcycle</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#-vehicle_1717237170">Specialty
+                                        Vehicle</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">SUV</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Truck</a>
+                                </li>
+                                <li class="dropdown-menu__list">
+                                    <a class="dropdown-item dropdown-menu__link" href="#">Van</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header-right d-none d-xl-flex">
+                <div class="dropdown lang-box">
+                    <button class="lang-box-btn" data-bs-toggle="dropdown">
+                        <span class="thumb">
+                            <img class="fit-image" src="assets/images/thumbs/s-1.jpg" alt="en">
+                        </span>
+                        <span class="text">English</span>
+                        <span class="icon">
+                            <i class="fas fa-angle-down"></i>
+                        </span>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li class="lang-box-item" data-code="en">
+                            <a href="" class="lang-box-link">
+                                <div class="thumb">
+                                    <img class="fit-image" src="assets/images/thumbs/s-1.jpg" alt="en">
+                                </div>
+                                <span class="text">Enlish</span>
+                            </a>
+                        </li>
+                        <li class="lang-box-item selected" data-code="hn">
+                            <a href="" class="lang-box-link">
+                                <div class="thumb">
+                                    <img class="fit-image" src="assets/images/thumbs/s-4.jpg" alt="en">
+                                </div>
+                                <span class="text">Bangla</span>
+                            </a>
+                        </li>
+                        <li class="lang-box-item" data-code="es">
+                            <a href="" class="lang-box-link">
+                                <div class="thumb">
+                                    <img class="fit-image" src="assets/images/thumbs/s-3.jpg" alt="en">
+                                </div>
+                                <span class="text">Spanish</span>
+                            </a>
+                        </li>
+                        <li class="lang-box-item" data-code="es">
+                            <a href="" class="lang-box-link">
+                                <div class="thumb">
+                                    <img class="fit-image" src="assets/images/thumbs/s-2.jpg" alt="hi">
+                                </div>
+                                <span class="text">Hindi</span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <a href="login.html" class="btn btn--md pill btn--base">Download App</a>
+                <a href="login.html" class="btn btn--md pill btn-outline--dark">
+                    <span class="icon">
+                        <i class="fa-regular fa-circle-user"></i>
+                    </span>
+                    Login
+                </a>
+            </div>
+        </nav>
+    </div>
+</header>
+<!-- ==================== Header End Here ==================== -->
+<main>
+    
+    <section class="about-section my-120" id="about">
+    <div class="container">
+        <div class="row">
+            <!-- Left Side Image -->
+            <div class="col-xl-6">
+                <div class="about-section__left">
+                    <div class="about-section__img">
+                        <img src="assets/images/thumbs/about-1.jpg" alt="image">
+
+                        <div class="about-section__crop-harvest">
+                            <div class="about-section__crop-harvest-icon">
+                                <span class="fas fa-utensils"></span>
+                            </div>
+                            <h3 class="about-section__crop-harvest-title">Meals<br> Delivered</h3>
+                            <div class="about-section__crop-harvest-count count-box">
+                                <h3 class="count-text" data-stop="150" data-speed="1500"></h3>
+                                <span>K+</span>
+                            </div>
+                        </div>
+
+                        <div class="about-section__img-shape-1 animation-y">
+                            <img src="assets/images/thumbs/about-2.png" alt="image">
+                        </div>
+
+                        <div class="about-section__shape-1 animation-x">
+                            <img src="assets/images/thumbs/about-3.png" alt="image">
+                        </div>
+                    </div>
+
+                    <div class="about-section__field-box">
+                        <div class="about-section__count-box count-box">
+                            <h3 class="count-text" data-stop="250" data-speed="1500"></h3>
+                            <span>+</span>
+                        </div>
+                        <p class="about-section__field-text">Daily Orders</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-xl-6">
+                <div class="about-section__right">
+                    <div class="section-heading style-left">
+                        <div class="section-heading__tagline-box">
+                            <div class="section-heading__shape-1">
+                                <img src="assets/images/shapes/title-1.png" alt="">
+                            </div>
+                            <h6 class="section-heading__tagline">ABOUT US</h6>
+                            <div class="section-heading__shape-1">
+                                <img src="assets/images/shapes/title-1.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="section-heading__title">Fresh. Fast. Delivered With Care.</h3>
+                    </div>
+
+                    <p class="about-section__text">
+                        We are a modern cloud kitchen serving fresh, hygienic and chef-crafted meals
+                        straight to your doorstep. Every dish is prepared with premium ingredients,
+                        consistent taste and complete hygiene — ensuring a wonderful food experience every time.
+                    </p>
+
+                    <h4 class="about-section__title-1">Why customers trust us:</h4>
+
+                    <div class="about-section__points-box-and-since">
+                        <ul class="about-section__points list-unstyled">
+
+                            <li>
+                                <div class="icon">
+                                    <span class="fas fa-bowl-food"></span>
+                                </div>
+                                <p>Freshly prepared meals using<br>premium ingredients.</p>
+                            </li>
+
+                            <li>
+                                <div class="icon">
+                                    <span class="fas fa-truck-fast"></span>
+                                </div>
+                                <p>Super-fast delivery with optimized<br>kitchen workflow.</p>
+                            </li>
+
+                            <li>
+                                <div class="icon">
+                                    <span class="fas fa-star"></span>
+                                </div>
+                                <p>Top-rated service, consistent taste<br>& customer satisfaction.</p>
+                            </li>
+
+                        </ul>
+
+                        <div class="about-section__since-box">
+                            <div class="about-section__since-icon">
+                                <span class="fas fa-kitchen-set"></span>
+                            </div>
+                            <h5 class="about-section__since-title">Serving Since</h5>
+                            <h4 class="about-section__since-year">2022</h4>
+                        </div>
+
+                    </div>
+
+                    <div class="about-section__btn-and-video">
+                        <div class="about-section__btn-box">
+                            <a class="btn btn--base" href="#">
+                                More About Us <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="about-section__video-box">
+                            <div class="about-section__video-link">
+                                <a href="https://www.youtube.com/watch?v=Get7rqXYrbQ" class="video-popup">
+                                    <div class="about-section__video-icon">
+                                        <span class="fas fa-play"></span>
+                                        <i class="ripple"></i>
+                                    </div>
+                                </a>
+                            </div>
+                            <p class="about-section__video-text">Watch Our Story</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!--========================== Testimonials Section Start ==========================-->
+<section class="testimonials py-120 section-bg my-120">
+    <div class="container">
+        <div class="section-heading d-none">
+            <h2 class="section-heading__title text-dark"> Client’s Review </h2>
+            <span class="section-heading__bar style-two"></span>
+            <p class="section-heading__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo repudiandae
+                mollitia tenetur quasi. Deleniti reiciendis veniam ipsa perferendis, id aperiam.</p>
+        </div>
+        <div class="testimonial-slider d-none">
+            <div class="testimonails-card">
+                <div class="testimonial-item">
+                    <div class="testimonial-item__content">
+                        <div class="testimonial-item__info">
+                            <div class="testimonial-item__thumb">
+                                <img src="assets/images/thumbs/user-profile.png" class="fit-image" alt="">
+                            </div>
+                            <div class="testimonial-item__details">
+                                <h5 class="testimonial-item__name"> Robiul Hasan</h5>
+                                <span class="testimonial-item__designation"> CEO & Founder</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-item__rating">
+                            <ul class="rating-list">
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="testimonial-item__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Consequuntur culpa magni, recusandae beatae provident nesciunt, quam corrupti rerum quod
+                        voluptatibus alias id!</p>
+                </div>
+            </div>
+            <div class="testimonails-card">
+                <div class="testimonial-item">
+                    <div class="testimonial-item__content">
+                        <div class="testimonial-item__info">
+                            <div class="testimonial-item__thumb">
+                                <img src="assets/images/thumbs/user-profile.png" class="fit-image" alt="">
+                            </div>
+                            <div class="testimonial-item__details">
+                                <h5 class="testimonial-item__name"> John Doe</h5>
+                                <span class="testimonial-item__designation"> Web Devloper </span>
+                            </div>
+                        </div>
+                        <div class="testimonial-item__rating">
+                            <ul class="rating-list">
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="testimonial-item__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Consequuntur culpa magni, recusandae beatae provident nesciunt, quam corrupti rerum quod
+                        voluptatibus alias id!</p>
+                </div>
+            </div>
+            <div class="testimonails-card">
+                <div class="testimonial-item">
+                    <div class="testimonial-item__content">
+                        <div class="testimonial-item__info">
+                            <div class="testimonial-item__thumb">
+                                <img src="assets/images/thumbs/user-profile.png" class="fit-image" alt="">
+                            </div>
+                            <div class="testimonial-item__details">
+                                <h5 class="testimonial-item__name"> Mark Smith</h5>
+                                <span class="testimonial-item__designation"> Web Designer</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-1__testimonials">
+                            <ul class="rating-list">
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star-half-alt"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="testimonial-item__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Consequuntur culpa magni, recusandae beatae provident nesciunt, quam corrupti rerum quod
+                        voluptatibus alias id!</p>
+                </div>
+            </div>
+            <div class="testimonails-card">
+                <div class="testimonial-item">
+                    <div class="testimonial-item__content">
+                        <div class="testimonial-item__info">
+                            <div class="testimonial-item__thumb">
+                                <img src="assets/images/thumbs/user-profile.png" class="fit-image" alt="">
+                            </div>
+                            <div class="testimonial-item__details">
+                                <h5 class="testimonial-item__name"> Robiul Hasan</h5>
+                                <span class="testimonial-item__designation"> Founder</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-item__rating">
+                            <ul class="rating-list">
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star"></i></li>
+                                <li class="rating-list__item"><i class="fas fa-star-half-alt"></i></li>
+                                <li class="rating-list__item"><i class="far fa-star"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="testimonial-item__desc">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Consequuntur culpa magni, recusandae beatae provident nesciunt, quam corrupti rerum quod
+                        voluptatibus alias id!</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-4 pe-lg-5">
+                <div class="testimonial__left">
+                    <div class="testimonial-content">
+                        <div class="testimonial-content__tagline-box">
+                            <div class="testimonial-content__shape-1">
+                                <img src="assets/images/shapes/title-1.png" alt="">
+                            </div>
+                            <h6 class="testimonial-content__tagline">Our Feedbacks</h6>
+                            <div class="testimonial-content__shape-1">
+                                <img src="assets/images/shapes/title-2.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="testimonial-content__title">What They’re Talking About Our Company?
+                        </h3>
+                    </div>
+                    <p class="testimonial__left-text">Aliquam viverra arcu. Donec aliquet blandit enim
+                        feugiat. Suspendisse id quam sed eros tincidunt luctus sit amet eu nibh tempus turpis
+                    </p>
+                    <div class="testimonial__btn-box">
+                        <a class="btn btn--base" href="#">
+                            View all testimonials
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-8">
+                <div class="testimonial__right">
+                    <div class="testimonial-item__img-1">
+                        <img src="assets/images/shapes/test-1.jpg" alt="">
+                    </div>
+                    <div class="testimonial__shape-2">
+                        <img src="assets/images/shapes/test-2.png" alt="">
+                    </div>
+                    <div class="testimonial-slider">
+                        <div class="testimonial-card">
+                            <div class="testimonial-item">
+                                <div class="testimonial-item__content">
+                                    <div class="testimonial-item__quote">
+                                        <span class="icon-left">
+                                            <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="0" viewBox="0 0 24 24" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><g  fill="currentColor" fill-rule="nonzero"><path d="M6.5 3C9.694 3 12 5.637 12 9.542c-.02 5.673-4.285 9.684-10.438 10.454-.57.072-.79-.72-.265-.953 2.36-1.05 3.553-2.382 3.707-3.7.115-.985-.42-1.848-1.093-2.01C2.168 12.914 1 10.743 1 8.5A5.5 5.5 0 0 1 6.5 3zM18.5 3C21.694 3 24 5.637 24 9.542c-.02 5.673-4.285 9.684-10.438 10.454-.57.072-.79-.72-.265-.953 2.36-1.05 3.553-2.382 3.707-3.7.115-.985-.42-1.848-1.093-2.01C14.168 12.914 13 10.743 13 8.5A5.5 5.5 0 0 1 18.5 3z"  fill="currentColor" opacity="1" data-original="#fac14c" class=""></path></g></g></svg>
+                                        </span>
+                                    </div>
+                                    <p class="testimonial-item__text">Having been a host farmer for three
+                                        seasons, we’ve seen
+                                        firsthand the difference this
+                                        internship makes in beginning
+                                        farmers and host farms a like As
+                                        a farmer.</p>
+                                    <div class="testimonial-item__client-info">
+                                        <h3 class="mb-0">Dapper John</h3>
+                                    </div>
+                                    <div class="testimonial-item__shape-1">
+                                        <img src="assets/images/shapes/test-3.png" alt="">
+                                    </div>
+                                </div>
+                                <div class="testimonial-item__img">
+                                    <img src="assets/images/thumbs/test-1.jpg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--========================== Testimonials Section End ==========================-->
+    
+
+</main>
+<!-- Footer -->
+
+
+<!-- Jquery js -->
+<script src="assets/js/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap Bundle Js -->
+<script src="assets/js/boostrap.bundle.min.js"></script>
+<!-- Slick js -->
+<script src="assets/js/slick.min.js"></script>
+<!-- Odometer js -->
+<script src="assets/js/odometer.min.js"></script>
+<!-- Viewport js -->
+<script src="assets/js/viewport.jquery.js"></script>
+
+ <!-- main js -->
+ <script src="assets/js/main.js"></script>
+</body>
+</html>
